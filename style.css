@@ -1,0 +1,381 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #F3E6BD, #fff8ea);
+    color: #640D14;
+}
+
+/* HEADER */
+
+header{
+    width: 100%;
+    height: 10rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 6%;
+
+    background: rgba(173, 40, 49, 0.95);
+
+    backdrop-filter: blur(10px);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 4px 20px rgba(100, 13, 20, 0.2);
+}
+
+.logo{
+    font-size: 3.8rem;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.icon-cart img{
+    width: 6rem;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.icon-cart img:hover{
+    transform: scale(1.08) rotate(5deg);
+}
+
+/* TITULO */
+
+.title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin: 5rem 0 3rem;
+}
+
+.title h3{
+    font-size: 3.5rem;
+    color: #AD2831;
+    text-shadow: 0 3px 10px rgba(173, 40, 49, 0.15);
+}
+
+.title img{
+    width: 6rem;
+    border-radius: 50%;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-10px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+}
+
+/* SWIPER */
+
+.swiper{
+    width: 100%;
+    padding: 6rem 0;
+}
+
+.swiper-slide{
+    width: 320px !important;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img{
+    width: 320px;
+    height: 320px;
+
+    object-fit: contain;
+
+    transition: 0.4s;
+
+    filter: drop-shadow(0 10px 15px rgba(100, 13, 20, 0.15));
+}
+
+.swiper-slide img:hover{
+    transform: scale(1.08) rotate(-2deg);
+}
+
+/* RECEITAS */
+
+.receitas-section{
+    width: 92%;
+    max-width: 1300px;
+
+    margin: 0 auto 6rem;
+
+    background: rgba(255,255,255,0.75);
+
+    backdrop-filter: blur(8px);
+
+    padding: 6rem;
+
+    border-radius: 3rem;
+
+    border: 3px solid #FD9BB7;
+
+    box-shadow: 0 15px 40px rgba(100, 13, 20, 0.08);
+}
+
+.receitas-section h1{
+    font-size: 4rem;
+
+    color: #AD2831;
+
+    margin-bottom: 2rem;
+
+    border-bottom: 3px dashed #D8973C;
+
+    padding-bottom: 1.5rem;
+}
+
+.receitas-section h2{
+    font-size: 2.8rem;
+
+    color: #640D14;
+
+    margin: 4rem 0 2rem;
+}
+
+.receitas-section h3{
+    font-size: 3rem;
+
+    color: #D8973C;
+
+    margin-top: 4rem;
+    margin-bottom: 1rem;
+}
+
+.receitas-section h4{
+    font-size: 1.8rem;
+
+    color: #640D14;
+
+    margin-bottom: 3rem;
+
+    line-height: 1.6;
+}
+
+.receitas-section img{
+    width: 100%;
+    max-width: 500px;
+
+    display: block;
+
+    margin: 3rem auto;
+
+    transition: 0.3s;
+}
+
+.receitas-section img:hover{
+    transform: scale(1.03);
+}
+
+.receitas-section ul,
+.receitas-section ol{
+    padding-left: 3rem;
+}
+
+.receitas-section ul li,
+.receitas-section ol li{
+    font-size: 1.9rem;
+
+    margin-bottom: 1.5rem;
+
+    line-height: 1.8;
+}
+
+.receitas-section li::marker{
+    color: #AD2831;
+}
+
+.receitas-section a{
+    display: inline-block;
+
+    margin-top: 4rem;
+
+    font-size: 1.9rem;
+
+    color: white;
+
+    background: linear-gradient(to right, #FD9BB7, #AD2831);
+
+    padding: 1.4rem 2.5rem;
+
+    border-radius: 5rem;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+
+    box-shadow: 0 8px 20px rgba(173, 40, 49, 0.2);
+}
+
+.receitas-section a:hover{
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 25px rgba(173, 40, 49, 0.3);
+}
+
+/* TABELA NUTRICIONAL */
+
+.nutritional-table{
+    margin-top: 5rem;
+
+    background: #fffaf3;
+
+    border-radius: 2.5rem;
+
+    overflow: hidden;
+
+    border: 3px solid #FD9BB7;
+
+    box-shadow: 0 10px 25px rgba(100, 13, 20, 0.08);
+}
+
+.nutritional-table .header{
+    background: linear-gradient(to right, #AD2831, #640D14);
+
+    color: white;
+
+    padding: 2.5rem;
+}
+
+.nutritional-table .header h2{
+    color: white;
+    margin: 0;
+    font-size: 3rem;
+}
+
+.nutritional-table .header p{
+    margin-top: 1rem;
+    font-size: 1.6rem;
+}
+
+.nutritional-table table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.nutritional-table th{
+    background: #FD9BB7;
+
+    color: #640D14;
+
+    font-size: 1.8rem;
+
+    padding: 1.8rem;
+}
+
+.nutritional-table td{
+    padding: 1.8rem;
+
+    font-size: 1.7rem;
+
+    border-bottom: 1px solid #f3d8c7;
+}
+
+.nutritional-table tr:nth-child(even){
+    background: #fff6ee;
+}
+
+.nutritional-table tr:hover{
+    background: #ffe6ef;
+    transition: 0.3s;
+}
+
+.nutritional-table .footer{
+    padding: 2rem;
+
+    font-size: 1.4rem;
+
+    color: #640D14;
+
+    background: #fff1e3;
+}
+
+/* REDES */
+
+.networks{
+    width: 100%;
+
+    text-align: center;
+
+    padding: 4rem 0 5rem;
+}
+
+.networks i{
+    font-size: 4.5rem;
+
+    margin: 0 2rem;
+
+    color: #640D14;
+
+    transition: 0.3s;
+}
+
+.networks i:hover{
+    color: #D8973C;
+
+    transform: translateY(-8px) scale(1.1);
+
+    cursor: pointer;
+}
+
+/* RESPONSIVO */
+
+@media(max-width: 768px){
+
+    html{
+        font-size: 55%;
+    }
+
+    .title{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .receitas-section{
+        padding: 3rem;
+    }
+
+    .swiper-slide{
+        width: 260px !important;
+    }
+
+    .swiper-slide img{
+        width: 260px;
+        height: 260px;
+    }
+
+    .nutritional-table{
+        overflow-x: auto;
+    }
+}
